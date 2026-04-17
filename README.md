@@ -76,6 +76,16 @@ print(encoder.applied_adaptation)
 print(encoder.adaptation_injected_modules)
 ```
 
+## Installation
+
+Install the shared encoder runtime with:
+
+```bash
+pip install -r requirements.txt
+```
+
+This `requirements.txt` is trimmed for `eeg_al`-style FM encoder loading. It includes the common runtime needed by this repository and the vendored FM code paths it imports, but not full experiment/training dependencies from consuming projects.
+
 Environment variables can replace explicit arguments:
 - `EEG_FM_REPO_ROOT`
 - `EEG_FM_WEIGHTS_ROOT`
