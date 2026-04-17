@@ -1,4 +1,4 @@
-# eeg_fm_shared
+# EEG_FM_Encoder
 
 EEG foundation model encoder loading code for reuse across projects.
 
